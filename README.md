@@ -51,9 +51,6 @@ O trabalho gerou entregas formais do programa (entregáveis e relatórios de sta
 
 ## Links
 
-- Pasta do projeto no Drive: https://drive.google.com/drive/folders/1M0f-hMErDrC0w6PPnVV5Li0KQypJuEqC
-- Arquivos produzidos: https://drive.google.com/drive/folders/1Jf2AmhJtZqRHUZRRpWiADJ039m0KwmLB
-- Cartão no Trello (quadro Arquivos): https://trello.com/c/nvZendgr
 - LinkedIn (projetos): https://www.linkedin.com/in/bruno-nicacio/
 
 <!-- Pendências: foto/imagem do projeto, link público de protótipo/pitch e postagem específica no LinkedIn ainda não constam nas fontes; adicionar quando houver arquivo/link verificado. -->
